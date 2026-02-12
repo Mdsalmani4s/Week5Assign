@@ -1,0 +1,25 @@
+# Week 5 – Neural Networks for Vision Tasks
+
+## Setup & Run
+
+```bash
+pip install -r requirements.txt
+```
+
+| Script | What it does | Commit message |
+|---|---|---|
+| `image_captioning.py` | RNN-based captioning (BLIP) | `Implemented RNN-based image captioning` |
+| `attention_captioning.py` | Attention captioning (ViT-GPT2) | `Implemented attention-based image captioning` |
+| `image_gradients.py` | Saliency map + confusion matrix + metrics table | `Generated saliency maps for image visualization` |
+| `style_transfer.py` | Neural style transfer (VGG19) | `Implemented neural style transfer` |
+
+Run each script individually:
+
+```bash
+python image_captioning.py
+python attention_captioning.py
+python image_gradients.py
+python style_transfer.py
+```
+
+All outputs are saved to the `outputs/` folder.
